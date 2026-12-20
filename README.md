@@ -1,4 +1,3 @@
-
 # Product Design Toolkit
 
 A practical open-source resource for product designers building consistent, accessible and scalable digital experiences.
@@ -6,17 +5,20 @@ A practical open-source resource for product designers building consistent, acce
 ## What's Included
 
 - Design tokens in JSON and CSS
-- Typography and spacing guidelines
+- Typography, spacing and visual design guidelines
 - UX writing principles and reusable copy patterns
-- Accessibility guidelines
+- Accessibility guidelines and best practices
+- Component design guidelines
 - Contribution guidelines
 
 ## Getting Started
 
-1. Explore `design-tokens.json` for the design token system.
-2. Import `tokens.css` into your project.
-3. Read `design-tokens.md` for token usage guidelines.
-4. Explore `ux-writing.md` for practical UX writing patterns.
+1. Explore [`design-tokens.json`](tokens/design-tokens.json) for the complete design token system.
+2. Import [`tokens.css`](tokens/tokens.css) into your project.
+3. Read [`design-tokens.md`](tokens/design-tokens.md) for token usage guidelines.
+4. Explore [`ux-writing.md`](guidelines/ux-writing.md) for practical UX writing patterns.
+5. Review [`accessibility.md`](guidelines/accessibility.md) for accessibility principles.
+6. Read [`component-guidelines.md`](guidelines/component-guidelines.md) for reusable component design practices.
 
 ## Who Is This For?
 
