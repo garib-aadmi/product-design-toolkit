@@ -1,24 +1,39 @@
+
 # Product Design Toolkit
 
-A practical, open-source starter kit for product designers building consistent digital products.
+A practical open-source resource for product designers building consistent, accessible and scalable digital experiences.
 
-## What's included
-- A neutral-first design token set (JSON + CSS custom properties)
-- Typography, spacing, radius, elevation and semantic color guidance
-- UX writing principles and reusable interface copy patterns
-- Accessible component guidance and contribution instructions
+## What's Included
 
-## Getting started
-1. Review `tokens/design-tokens.json`.
-2. Copy the CSS variables from `tokens/tokens.css` into your project.
-3. Use `docs/ux-writing.md` for interface copy patterns.
-4. Adapt the tokens to your product and document any changes.
+- Design tokens in JSON and CSS
+- Typography and spacing guidelines
+- UX writing principles and reusable copy patterns
+- Accessibility guidelines
+- Contribution guidelines
 
-## Project status
-Early-stage starter kit. Contributions, examples, accessibility reviews and framework adapters are welcome.
+## Getting Started
 
-## Maintainer
-Created and maintained by the repository owner. Update this section with your public profile and contact details before publishing.
+1. Explore `design-tokens.json` for the design token system.
+2. Import `tokens.css` into your project.
+3. Read `design-tokens.md` for token usage guidelines.
+4. Explore `ux-writing.md` for practical UX writing patterns.
+
+## Who Is This For?
+
+- Product Designers
+- UX Designers
+- UI Designers
+- Design System Designers
+- Frontend Developers
+
+## Project Status
+
+Early-stage open-source toolkit. Contributions, suggestions and improvements are welcome.
+
+## Contributing
+
+Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting contributions.
 
 ## License
-MIT. See `LICENSE`.
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE).
